@@ -1,0 +1,5 @@
+1. Download python 3.10 from this link: https://www.python.org/ftp/python/3.10.7/python-3.10.7-amd64.exe
+2. Install VS code
+3. After installing python library, install packages from pip with command:
+   $ pip install -r requirements.txt
+4. Run the test file.
